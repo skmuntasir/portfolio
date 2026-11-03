@@ -32,7 +32,7 @@ This outputs a static site to `dist/`, ready to deploy to Vercel, Netlify, or an
      const EMAILJS_PUBLIC_KEY = 'YOUR_PUBLIC_KEY';
      ```
    - Make sure your EmailJS template's input field names match the form: `user_name`, `user_email`, `subject`, `message`.
-4. **Project screenshots** — each project card in `src/data/projects.js` has an `image: null` field. Add real screenshot paths (e.g. place images in `public/projects/` and set `image: '/projects/aivo.png'`) to replace the "screenshot coming soon" placeholder.
+4. **Project screenshots** — images live in `public/` and are referenced by the `image` field of each entry in `src/data/projects.js`. The first 6 projects show by default; the rest sit behind "See More" (change `FEATURED_COUNT` in that file to adjust).
 
 ## Project structure
 
