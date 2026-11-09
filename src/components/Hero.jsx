@@ -36,7 +36,6 @@ export default function Hero() {
 
   return (
     <section id="hero" className="relative min-h-screen flex items-center pt-32 pb-28 overflow-hidden">
-      <div className="absolute inset-0 bg-grid pointer-events-none" />
       <div
         className="absolute -top-40 left-1/2 -translate-x-1/2 h-[520px] w-[520px] rounded-full pointer-events-none"
         style={{ background: 'radial-gradient(circle, rgba(99,102,241,0.16), transparent 70%)' }}
@@ -48,8 +47,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.15 }}
         >
-          <span className="inline-flex items-center gap-2 rounded-full glass px-3 py-1 text-xs font-mono text-current/70">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+          <span className="inline-flex items-center rounded-full glass px-3 py-1 text-xs font-mono text-current/70">
             open to internship &amp; full-time roles
           </span>
 
@@ -84,11 +82,11 @@ export default function Hero() {
               className="h-full w-full rounded-full grid place-items-center overflow-hidden"
               style={{ background: 'var(--color-ink-900)' }}
             >
-              {/* Replace src below with your own photo, e.g. /profile.jpg */}
+              {/* Replace src below with your own photo, e.g. /profile.png */}
               <img
-                src="/profile.jpg"
+                src="/profile.png"
                 alt="Sk Tasrian Muntasir"
-                className="h-full w-full object-cover"
+                className="h-full w-full object-cover object-top"
                 onError={(e) => {
                   e.currentTarget.style.display = 'none';
                   e.currentTarget.nextElementSibling.style.display = 'flex';

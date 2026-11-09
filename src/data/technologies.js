@@ -1,6 +1,7 @@
 import {
   SiPython, SiJavascript, SiTypescript, SiHtml5, SiCss, SiReact,
   SiFlask, SiMongodb, SiSupabase, SiVite, SiGithub, SiLinux, SiFigma, SiLatex,
+  SiVercel, SiRender,
 } from 'react-icons/si';
 import { VscVscode } from 'react-icons/vsc';
 
@@ -20,4 +21,6 @@ export const technologies = [
   { name: 'Linux', icon: SiLinux, color: '#FCC624' },
   { name: 'Figma', icon: SiFigma, color: '#F24E1E' },
   { name: 'LaTeX', icon: SiLatex, color: '#008080' },
+  { name: 'Vercel', icon: SiVercel },
+  { name: 'Render', icon: SiRender, color: '#46E3B7' },
 ];
