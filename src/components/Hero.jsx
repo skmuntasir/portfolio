@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 
-const roles = ['Software Engineer', 'Full-Stack Developer', 'Machine Learning Enthusiast'];
+const roles = ['Graduate Software Developer', 'Full-Stack Developer', 'AI & Machine Learning'];
 
 function useTypewriter(words, { typeSpeed = 55, deleteSpeed = 30, pause = 1400 } = {}) {
   const [index, setIndex] = useState(0);

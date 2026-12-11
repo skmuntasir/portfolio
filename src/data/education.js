@@ -3,7 +3,7 @@ export const education = [
     school: 'BRAC University',
     degree: 'Bachelor of Science in Computer Science',
     period: null,
-    detail: 'CGPA: 3.01 / 4.00',
+    detail: null,
   },
   {
     school: 'Cantonment English School and College',

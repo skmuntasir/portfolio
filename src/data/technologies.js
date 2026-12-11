@@ -1,6 +1,6 @@
 import {
   SiPython, SiJavascript, SiTypescript, SiHtml5, SiCss, SiReact,
-  SiFlask, SiMongodb, SiSupabase, SiVite, SiGithub, SiLinux, SiFigma, SiLatex,
+  SiFlask, SiNodedotjs, SiMongodb, SiSupabase, SiVite, SiGithub, SiLinux, SiFigma, SiLatex,
   SiVercel, SiRender,
 } from 'react-icons/si';
 import { VscVscode } from 'react-icons/vsc';
@@ -14,6 +14,7 @@ export const technologies = [
   { name: 'React', icon: SiReact, color: '#61DAFB' },
   { name: 'Vite', icon: SiVite, color: '#646CFF' },
   { name: 'Flask', icon: SiFlask },
+  { name: 'Node.js', icon: SiNodedotjs, color: '#5FA04E' },
   { name: 'MongoDB', icon: SiMongodb, color: '#47A248' },
   { name: 'Supabase', icon: SiSupabase, color: '#3ECF8E' },
   { name: 'GitHub', icon: SiGithub },
